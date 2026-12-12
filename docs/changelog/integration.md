@@ -10,6 +10,8 @@ Look for **⚠️ Action needed** when you update. Those changes can affect your
 
 ## 2026-12-12 {#v2026-12-12}
 
+[GitHub release](https://github.com/db1996/homeassistant_runelite/releases/tag/2026-12-12)
+
 ### ⚠️ Action needed: farming timers now turn ready by themselves {#farming-ready}
 
 After updating, Home Assistant shows a notification that links here.
