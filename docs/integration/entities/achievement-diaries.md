@@ -2,7 +2,7 @@
 
 Which achievement diary tiers you have completed, per area.
 
-⚙️ Requires **Achievement diaries** in the RuneLite plugin settings. The plugin sends it when you log in and when a diary changes. You can also set it yourself with [`runelite.set_achievement_diaries`](/integration/services/account-progress#set-achievement-diaries).
+⚙️ Requires **Achievement diaries** in the RuneLite plugin settings. The plugin sends it when you log in and when you complete a tier. It sends whether each tier is complete, not the task counts. You can also set it yourself with [`runelite.set_achievement_diaries`](/integration/services/account-progress#set-achievement-diaries).
 
 For an event when you finish a diary tier, see [Achievement Diary Notify](/integration/triggers/achievement-diary).
 

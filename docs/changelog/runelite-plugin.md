@@ -17,7 +17,29 @@ Waiting for review: [plugin-hub#20591](https://github.com/runelite/plugin-hub/pu
 - Sends the anima patch.
 - Fixes in the inventory tracking.
 
-**Integration:** [2026-11-12](/changelog/integration#v2026-11-12).
+Farming:
+
+- Sends the hops, grape, belladonna, calquat, celastrus and crystal tree patches. These were skipped before.
+- Fixed: the crystal tree patch was sent to `crystal_patch` instead of `crystal_tree_patch`.
+- New **Farming crops and locations** option (on by default): sends the crop growing per patch type, its icon, and each patch location with its crop, state and growth stage. A patch type is also sent again when only its crops change.
+- The farming contract includes the crop's icon.
+
+Account progress, each with its own option (off by default):
+
+- **Quest list**: every quest with its state, and your quest points. On login and when a quest's progress changes.
+- **Achievement diaries**: which tiers are complete. On login and when you complete a tier.
+- **Combat achievements**: points, tasks done per tier, the points needed per tier, and the completed task names. On login and when your points change.
+- **Collection log**: open the collection log once to sync it. The plugin reads the whole log through its search, and sends every page with the items you have. Until your first sync, the chat box reminds you after you log in. The totals are also sent whenever they change.
+
+Fixes:
+
+- The farming contract's status is `empty`, `occupied`, `diseased` or `dead` instead of `other`, and it is sent again when only the status changes.
+- Patch locations only include `stage` and `stages` while growing. For a harvestable patch these counted harvests, not growth.
+- Combat task events have the task name only: "A Slow Death" instead of " A Slow Death (1 point).".
+- Sends your maximum hitpoints and prayer (`max_health`, `max_prayer`). Before, the health sensor always had `max_health: 0`.
+- No longer sends `quest_points_total`; the value read was not the total quest points.
+
+**Integration:** [2026-11-12](/changelog/integration#v2026-11-12), [2026-12-12](/changelog/integration#v2026-12-12) for farming and account progress, and the [next release](/changelog/integration#next) for `max_health` and `max_prayer`.
 
 ---
 

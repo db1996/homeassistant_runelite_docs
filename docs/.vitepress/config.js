@@ -13,6 +13,7 @@ export default {
     sidebar: {
       '/integration/': [
         { text: 'Integration', link: '/integration/' },
+        { text: 'OSRS Hub dashboard', link: '/integration/dashboard' },
         {
           text: 'Entities',
           items: [

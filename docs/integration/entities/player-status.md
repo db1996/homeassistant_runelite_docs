@@ -31,8 +31,8 @@ Attributes:
 
 The stat entities include:
 
-- `current_health`
-- `current_prayer`
+- `current_health`, and `max_health`: your hitpoints level
+- `current_prayer`, and `max_prayer`: your prayer level
 - `current_run_energy`
 - `current_special_attack`
 

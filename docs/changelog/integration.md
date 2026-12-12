@@ -8,6 +8,25 @@ Look for **⚠️ Action needed** when you update. Those changes can affect your
 
 ---
 
+## Next release {#next}
+
+### OSRS Hub dashboard
+
+- The integration now comes with the [OSRS Hub](/integration/dashboard), a dashboard laid out like the game client. It shows your skills, quests, diaries, combat achievements, collection log, inventory, equipment, farming, slayer task and status, and has buttons to update the farming timers, dailies and Miscellania from your phone.
+- Every account gets an **OSRS** entry in the sidebar, on by default. To hide it: **Settings** > **Devices & services** > **RuneLite** > **Configure** > **Show OSRS Hub in the sidebar**.
+- You can also put it on your own dashboard as the `custom:osrs-hub-card` card. See [On your own dashboard](/integration/dashboard#on-your-own-dashboard).
+- Item icons are downloaded once and then served by Home Assistant. New service [`runelite.prefetch_item_icons`](/integration/dashboard#item-icons) downloads them all at once.
+
+### Other
+
+- **Configure** on an account opens the new options instead of a broken copy of the setup form.
+- The health and prayer sensors store `max_health` and `max_prayer` when the plugin sends them. Before, `max_health` stayed at 0.
+- `set_entity_data` and `set_multi_entity_data` ignore fields they don't know, instead of rejecting the whole call. A newer plugin can no longer break all entity updates on an older integration.
+
+**Plugin:** `max_health` and `max_prayer` come with the [next plugin update](/changelog/runelite-plugin#next). The dashboard works with every plugin version.
+
+---
+
 ## 2026-12-12 {#v2026-12-12}
 
 [GitHub release](https://github.com/db1996/homeassistant_runelite/releases/tag/2026-12-12)
@@ -102,7 +121,7 @@ They are filled with the new [account progress services](/integration/services/a
 
 - A one-time notification after an update when something changed that may need action. It is shown once, and not on a fresh install.
 
-**Plugin:** no plugin release sends the new data yet. Until one does, the new patch types are only set by hand, and the account progress sensors stay empty unless you call the services yourself. The "ready by itself" change works with every plugin version.
+**Plugin:** the [next plugin update](/changelog/runelite-plugin#next) sends the new patch types, the crops and locations, and the account progress. Until it is released, the new patch types are only set by hand, and the account progress sensors stay empty unless you call the services yourself. The "ready by itself" change works with every plugin version.
 
 ---
 

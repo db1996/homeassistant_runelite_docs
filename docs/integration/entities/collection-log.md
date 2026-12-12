@@ -2,7 +2,7 @@
 
 Your collection log: an overview sensor with the totals, and one sensor per tab with the pages and items.
 
-⚙️ Requires **Collection log** in the RuneLite plugin settings. RuneLite can only read the collection log while it is open, so the plugin sends it after you open the collection log in game. You can also set it yourself with [`runelite.set_collection_log`](/integration/services/account-progress#set-collection-log).
+⚙️ Requires **Collection log** in the RuneLite plugin settings. RuneLite can only read the collection log while it is open, so **open the collection log in game once to sync it**. See [What the plugin sends](/runelite-plugin/synced-data#collection-log). You can also set it yourself with [`runelite.set_collection_log`](/integration/services/account-progress#set-collection-log).
 
 For an event when you get a new item, see [Collection Log Notify](/integration/triggers/collection-log).
 
@@ -45,7 +45,7 @@ One sensor per tab: Bosses, Raids, Clues, Minigames and Other. Each page is stor
 - `pages_synced`: number of pages stored
 - `pages`: per page name:
   - `obtained`, `total`: items obtained and items on the page
-  - `kill_count`, `kill_count_name`: for example `52` and `Vorkath kills`
+  - `kill_count`, `kill_count_name`: for example `52` and `Vorkath kills`. Not sent by the plugin; only when you call the service yourself
   - `items`: the items obtained, each with `id`, `name` and `quantity`
   - `item_ids`: every item on the page, obtained or not
 - `last_synced`: when the data was last updated

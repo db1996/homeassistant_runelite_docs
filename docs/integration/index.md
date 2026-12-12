@@ -54,6 +54,10 @@ services.py
 After completing the config flow, the integration will automatically create sensors under a hub for all the timers. And one for the farming tick offset, you can change the sensor's value to change it. 
 
 
+### OSRS Hub dashboard
+
+Every account gets an **OSRS** entry in the sidebar with the OSRS Hub, a dashboard laid out like the game client. See [OSRS Hub dashboard](/integration/dashboard).
+
 ### Accompanying runelite plugin
 
 I have built a custom runelite plugin to automatically update these entities. It will also automatically set the correct farming tick offset.

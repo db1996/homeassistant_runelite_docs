@@ -10,7 +10,7 @@ For an event when a quest is completed, see [Quest Complete Notify](/integration
 
 Your quest points and the state of every quest.
 
-⚙️ Requires **Quest list** in the RuneLite plugin settings. The plugin sends it when you log in and when you complete a quest. You can also set it yourself with [`runelite.set_quests`](/integration/services/account-progress#set-quests).
+⚙️ Requires **Quest list** in the RuneLite plugin settings. The plugin sends it when you log in and when a quest's progress changes. It doesn't send `quest_points_total`, or `quest_points`, `members` and `type` per quest. You can also set it yourself with [`runelite.set_quests`](/integration/services/account-progress#set-quests).
 
 ### Entity ID
 

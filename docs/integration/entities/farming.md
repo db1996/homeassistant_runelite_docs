@@ -48,6 +48,15 @@ The state is the status of the timer:
 | `not_planted` | Nothing planted in any patch of this type (from the plugin)               |
 | `empty`       | Harvested (when you set it yourself, for example from a dashboard button) |
 
+The farming contract can also be:
+
+| Status     | Meaning                                                          |
+| ---------- | ---------------------------------------------------------------- |
+| `empty`    | The contract's patch in the Farming Guild is empty               |
+| `occupied` | Another crop is growing in the contract's patch                  |
+| `diseased` | The contract crop is diseased                                    |
+| `dead`     | The contract crop is dead                                        |
+
 ### Switching to ready by itself
 
 A sensor that is `in_progress` switches to `ready` by itself at its `completion_time`. This works without RuneLite running, so a crop you planted and then set from your phone still turns ready on time.
@@ -88,7 +97,7 @@ The `patches` attribute lists every patch location of this type that the plugin 
 | `crop`            | Crop name, for example `Ranarr`. Left out for an empty patch               |
 | `item_id`         | Item ID of the crop                                                        |
 | `state`           | `growing`, `harvestable`, `diseased`, `dead`, `empty` or `filling`         |
-| `stage`, `stages` | Current growth stage and the number of stages                              |
+| `stage`, `stages` | Current growth stage and the number of stages. Only while growing          |
 | `completion_time` | When this patch is fully grown (ISO time)                                  |
 
 ```json
