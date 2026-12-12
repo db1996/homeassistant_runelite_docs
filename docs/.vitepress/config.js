@@ -6,7 +6,8 @@ export default {
     nav: [
       { text: 'Introduction', link: '/' },
       { text: 'Integration', link: '/integration/' },
-      { text: 'RuneLite plugin', link: '/runelite-plugin/' }
+      { text: 'RuneLite plugin', link: '/runelite-plugin/' },
+      { text: 'Changelog', link: '/changelog/' }
     ],
 
     sidebar: {
@@ -45,6 +46,18 @@ export default {
             },
             { text: 'Slayer Task', link: '/integration/entities/slayer-task' },
             { text: 'Quests', link: '/integration/entities/quests' },
+            {
+              text: 'Achievement Diaries',
+              link: '/integration/entities/achievement-diaries'
+            },
+            {
+              text: 'Combat Achievements',
+              link: '/integration/entities/combat-achievements'
+            },
+            {
+              text: 'Collection Log',
+              link: '/integration/entities/collection-log'
+            },
             {
               text: 'Inventory & Equipment',
               link: '/integration/entities/inventory'
@@ -94,6 +107,10 @@ export default {
               text: 'Kingdom of Miscellania',
               link: '/integration/services/miscellania'
             },
+            {
+              text: 'Account Progress',
+              link: '/integration/services/account-progress'
+            },
             { text: 'Entity Data', link: '/integration/services/entity-data' },
             {
               text: 'Test Event Triggers',
@@ -107,6 +124,10 @@ export default {
             {
               text: 'Farming patch calculator dashboard card',
               link: '/integration/examples/calculator-patches'
+            },
+            {
+              text: 'Farming ready notification',
+              link: '/integration/examples/farming-ready-notification'
             },
             {
               text: 'Simple farming timer dashboard card',
@@ -128,9 +149,16 @@ export default {
         }
       ],
 
+      '/changelog/': [
+        { text: 'Changelog', link: '/changelog/' },
+        { text: 'Integration', link: '/changelog/integration' },
+        { text: 'RuneLite plugin', link: '/changelog/runelite-plugin' }
+      ],
+
       '/runelite-plugin/': [
         { text: 'RuneLite plugin', link: '/runelite-plugin/' },
-        { text: 'Options', link: '/runelite-plugin/options' }
+        { text: 'Options', link: '/runelite-plugin/options' },
+        { text: 'What the plugin sends', link: '/runelite-plugin/synced-data' }
       ]
     }
   }

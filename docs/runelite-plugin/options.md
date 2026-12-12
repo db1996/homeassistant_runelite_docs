@@ -13,7 +13,7 @@
 
 | Name                           | Type    | Default | Description                                                                        | Related docs                                                                     |
 | ------------------------------ | ------- | ------- | ---------------------------------------------------------------------------------- | -------------------------------------------------------------------------------- |
-| Farming patches                | boolean | `true`  | Updates farming patch and compost bin entities                                     | [/integration/entities/farming](/integration/entities/farming)                   |
+| Farming patches                | boolean | `true`  | Updates farming patch and compost bin entities, with the crop and each patch location | [/integration/entities/farming](/integration/entities/farming)                   |
 | Farming contract               | boolean | `true`  | Updates farming contract entity                                                    | [/integration/entities/farming](/integration/entities/farming)                   |
 | Bird houses                    | boolean | `true`  | Updates birdhouse timers                                                           | [/integration/entities/farming](/integration/entities/farming)                   |
 | Dailies                        | boolean | `true`  | Updates daily activity entities                                                    | [/integration/entities/dailies](/integration/entities/dailies)                   |
@@ -28,6 +28,10 @@
 | Skill XP                       | boolean | `false` | Sends live XP per skill as it is gained, instead of waiting for the hiscores       | [/integration/entities/skills](/integration/entities/skills)                     |
 | Slayer task                    | boolean | `false` | Sends the current slayer task. Requires RuneLite's own Slayer plugin to be enabled | [/integration/entities/slayer-task](/integration/entities/slayer-task)           |
 | Quest progress                 | boolean | `false` | Sends the quest being worked on, with quest points and completion counts           | [/integration/entities/quests](/integration/entities/quests)                     |
+| Quest list                     | boolean | `false` | Sends every quest with its state, and your quest points. On login and when a quest is completed | [/integration/entities/quests](/integration/entities/quests) |
+| Achievement diaries            | boolean | `false` | Sends which diary tiers are complete. On login and when a diary changes | [/integration/entities/achievement-diaries](/integration/entities/achievement-diaries) |
+| Combat achievements            | boolean | `false` | Sends your CA points, progress per tier and completed tasks. On login and when a task is completed | [/integration/entities/combat-achievements](/integration/entities/combat-achievements) |
+| Collection log                 | boolean | `false` | Sends your collection log after you open it in game | [/integration/entities/collection-log](/integration/entities/collection-log) |
 | Inventory                      | boolean | `false` | Sends the items in your inventory and how many slots are free                      | [/integration/entities/inventory](/integration/entities/inventory)               |
 | Equipment                      | boolean | `false` | Sends the items you are wearing, per equipment slot                                | [/integration/entities/inventory](/integration/entities/inventory)               |
 | Activity                       | boolean | `false` | Sends which skill you are working on, read from your animation                     | [/integration/entities/current-activity](/integration/entities/current-activity) |

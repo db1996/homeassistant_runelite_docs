@@ -19,6 +19,6 @@ See the [Options](/runelite-plugin/options) page for all available plugin settin
 
 ## Events & Services
 
-The plugin emits events and batches entity updates which the integration consumes.
+The plugin emits events and batches entity updates which the integration consumes. It also syncs your account progress: quests, achievement diaries, combat achievements and the collection log.
 
-See the [integration](/integration/index) docs for more information about how to use these events/entities.
+See [What the plugin sends](/runelite-plugin/synced-data) for what is sent and when, and the [integration](/integration/index) docs for how to use these events and entities.
