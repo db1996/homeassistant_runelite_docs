@@ -24,7 +24,6 @@ Most entities follow this pattern:
 - [Achievement Diaries](/integration/entities/achievement-diaries)
 - [Combat Achievements](/integration/entities/combat-achievements)
 - [Collection Log](/integration/entities/collection-log)
-- [Inventory & Equipment](/integration/entities/inventory)
 - [Kingdom of Miscellania](/integration/entities/miscellania)
 
 The integration also creates [event entities](/integration/triggers/#event-entities) for the plugin's events.

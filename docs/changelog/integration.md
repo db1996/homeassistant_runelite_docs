@@ -12,10 +12,14 @@ Look for **⚠️ Action needed** when you update. Those changes can affect your
 
 ### OSRS Hub dashboard
 
-- The integration now comes with the [OSRS Hub](/integration/dashboard), a dashboard laid out like the game client. It shows your skills, quests, diaries, combat achievements, collection log, inventory, equipment, farming, slayer task and status, and has buttons to update the farming timers, dailies and Miscellania from your phone.
+- The integration now comes with the [OSRS Hub](/integration/dashboard), a dashboard laid out like the game client. It shows your skills, quests, diaries, combat achievements, collection log, farming, slayer task and status, and has buttons to update the farming timers, dailies and Miscellania from your phone.
 - Every account gets an **OSRS** entry in the sidebar, on by default. To hide it: **Settings** > **Devices & services** > **RuneLite** > **Configure** > **Show OSRS Hub in the sidebar**.
 - You can also put it on your own dashboard as the `custom:osrs-hub-card` card. See [On your own dashboard](/integration/dashboard#on-your-own-dashboard).
 - Item icons are downloaded once and then served by Home Assistant. New service [`runelite.prefetch_item_icons`](/integration/dashboard#item-icons) downloads them all at once.
+
+### ⚠️ Removed: inventory and equipment {#inventory-removed}
+
+The inventory and equipment sensors are removed. The Plugin Hub doesn't allow the RuneLite plugin to export this much player information, so the plugin no longer sends them ([2026.12.13](/changelog/runelite-plugin#next)). Their entities are removed when Home Assistant starts. Dashboards and automations that use `sensor.runelite_%username_inventory` or `sensor.runelite_%username_equipment` need to be updated.
 
 ### Other
 
@@ -163,7 +167,7 @@ They are filled with the new [account progress services](/integration/services/a
 
 [GitHub release](https://github.com/db1996/homeassistant_runelite/releases/tag/2026-09-21-1)
 
-- [Inventory and equipment](/integration/entities/inventory) sensors.
+- Inventory and equipment sensors (removed again in the [next release](#next)).
 - [Last quest](/integration/entities/quests#last-quest) sensor and the [quest complete event](/integration/triggers/quest-complete).
 - Fixed: `set_entity_data` rejected the last quest sensor's fields.
 

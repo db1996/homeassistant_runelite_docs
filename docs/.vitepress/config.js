@@ -60,10 +60,6 @@ export default {
               link: '/integration/entities/collection-log'
             },
             {
-              text: 'Inventory & Equipment',
-              link: '/integration/entities/inventory'
-            },
-            {
               text: 'Kingdom of Miscellania',
               link: '/integration/entities/miscellania'
             }

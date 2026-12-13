@@ -31,8 +31,6 @@ The chat box of the dashboard also shows these steps when it opens.
 | Combat Achievements | Points, current tier, progress to the next tier, tasks per tier and the completed tasks | [Combat achievements](/integration/entities/combat-achievements)                               |
 | Collection Log      | Obtained out of the total, per tab. **Open collection log** shows every page and item   | [Collection log](/integration/entities/collection-log)                                         |
 | Boss log            | Kill counts from the hiscores, in the combat tab                                        | [Activities](/integration/entities/activities)                                                 |
-| Inventory           | The items in your inventory                                                             | [Inventory](/integration/entities/inventory); the plugin no longer sends it                    |
-| Worn Equipment      | The items you are wearing                                                               | [Equipment](/integration/entities/inventory); the plugin no longer sends it                    |
 | Farming             | Every farming timer with its crop and locations, the dailies and Miscellania, and buttons to update them | [Farming](/integration/entities/farming)                                                       |
 | Slayer              | Your slayer task                                                                        | [Slayer task](/integration/entities/slayer-task)                                               |
 | Status              | Status effects and the aggression timer                                                 | [Status effects](/integration/entities/status-effects), [Aggression](/integration/entities/aggression) |
@@ -81,9 +79,9 @@ On a narrow screen, such as a phone, the card stacks the side panel below the ga
 
 ## Item icons
 
-The card shows item icons for the inventory, equipment, farming and the collection log. Home Assistant downloads each icon from RuneLite's servers the first time it is shown, and then keeps it in `<config>/.storage/runelite/item_icons/`. After that, every browser and phone gets it from Home Assistant. No icons come with the integration, so nothing is downloaded if you never open the dashboard.
+The card shows item icons for farming and the collection log. Home Assistant downloads each icon from RuneLite's servers the first time it is shown, and then keeps it in `<config>/.storage/runelite/item_icons/`. After that, every browser and phone gets it from Home Assistant. No icons come with the integration, so nothing is downloaded if you never open the dashboard.
 
-To download all icons at once, for example so the collection log opens quickly the first time, call the `runelite.prefetch_item_icons` service. It downloads the icon of every item the sensors know about: the synced collection log, farming crops, and the inventory and equipment. Icons that are already cached are skipped.
+To download all icons at once, for example so the collection log opens quickly the first time, call the `runelite.prefetch_item_icons` service. It downloads the icon of every item the sensors know about: the synced collection log and the farming crops. Icons that are already cached are skipped.
 
 ```yaml
 action: runelite.prefetch_item_icons
