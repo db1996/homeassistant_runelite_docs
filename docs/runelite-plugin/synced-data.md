@@ -27,7 +27,7 @@ Entity IDs use your character name in lower case, with every character other tha
 | Combat achievements   | Combat achievements   | On login, and when you complete a task            | `set_combat_achievements` | [Combat Achievements](/integration/entities/combat-achievements) |
 | Collection log        | Collection log        | After you open the collection log in game         | `set_collection_log`      | [Collection Log](/integration/entities/collection-log)         |
 
-The other entity options (player status, skills, inventory, slayer task, Miscellania, ...) are described on the [Options](/runelite-plugin/options) page and the linked entity pages.
+The other entity options (player status, skills, slayer task, Miscellania, ...) are described on the [Options](/runelite-plugin/options) page and the linked entity pages.
 
 ---
 

@@ -2,7 +2,9 @@
 
 Tracks what is in your inventory and what you are wearing.
 
-⚙️ Requires **Inventory** and/or **Equipment** in the RuneLite plugin settings.
+::: warning The plugin no longer sends these
+The Plugin Hub doesn't allow plugins to export this much player information, so the **Inventory** and **Equipment** options were removed from the RuneLite plugin in version 2026.12.13. The sensors still exist: you can fill them yourself with [`set_entity_data`](/integration/services/entity-data#set-entity-data).
+:::
 
 ## Entity IDs
 
