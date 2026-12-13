@@ -2,15 +2,17 @@
 
 Changes to the RuneLite plugin, newest first.
 
-The plugin has no version numbers. A new version reaches you when its update to the [RuneLite Plugin Hub](https://github.com/runelite/plugin-hub) is merged, so each release below is named after that date and links to its Plugin Hub pull request. RuneLite installs the update the next time it starts.
+A new version reaches you when its update to the [RuneLite Plugin Hub](https://github.com/runelite/plugin-hub) is merged. RuneLite installs it the next time it starts. From 2026.12.13 on, the plugin has a version number, shown in the Plugin Hub. Older releases had none, so they are named after the date their Plugin Hub pull request was merged.
 
 Most features also need the Home Assistant integration. The **Integration** line under a release names the [integration release](/changelog/integration) you need.
 
 ---
 
-## Next update {#next}
+## 2026.12.13 {#next}
 
-Waiting for review: [plugin-hub#20591](https://github.com/runelite/plugin-hub/pull/20591)
+Not released yet: waiting for review in [plugin-hub#20591](https://github.com/runelite/plugin-hub/pull/20591).
+
+⚠️ **Update the integration first.** This version sends farming data that integrations older than [2026-12-12](/changelog/integration#v2026-12-12) reject, and a rejected update stops all entity updates from the plugin.
 
 - New **Gem crab HP threshold event**, **HP threshold %** and **Gem crab can mine event** options.
 - New **Miscellania** option, with **Miscellania coffer threshold** and **Miscellania approval threshold**: sends the coffer and approval when you visit the kingdom.
@@ -39,7 +41,7 @@ Fixes:
 - Sends your maximum hitpoints and prayer (`max_health`, `max_prayer`). Before, the health sensor always had `max_health: 0`.
 - No longer sends `quest_points_total`; the value read was not the total quest points.
 
-**Integration:** [2026-11-12](/changelog/integration#v2026-11-12), [2026-12-12](/changelog/integration#v2026-12-12) for farming and account progress, and the [next release](/changelog/integration#next) for `max_health` and `max_prayer`.
+**Integration:** [2026-12-12](/changelog/integration#v2026-12-12) or later. `max_health` and `max_prayer` are stored from the [next integration release](/changelog/integration#next).
 
 ---
 
